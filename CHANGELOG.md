@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.1.2](https://github.com/roquerodrigo/tplink-deco-mcp-server/compare/v1.1.1...v1.1.2) (2026-11-30)
+
+### Improvements
+
+- Updated the tplink-deco-api dependency to version 2.2.0. ([#21](https://github.com/roquerodrigo/tplink-deco-mcp-server/pull/21))
+
 ## [1.1.1](https://github.com/roquerodrigo/tplink-deco-mcp-server/compare/v1.1.0...v1.1.1) (2026-11-16)
 
 ### Improvements
